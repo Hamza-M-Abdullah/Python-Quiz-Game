@@ -1,5 +1,3 @@
-# python-quiz-game
-A fun quiz contain basics question pf python
 # 🐍 Python Quiz Game
 
 A simple multiple-choice quiz game built using Python.
